@@ -1,14 +1,11 @@
 ## Multimodal Malware Family Classification
 
-AI-2002 – Artificial Intelligence | Fall 2026
+##AI-2002 – Artificial Intelligence | Fall 2026
 
 A multimodal machine learning project that classifies malware samples into nine different malware families using binary visualization, assembly instruction sequences, and engineered numerical features.
 
 Team Members
-Name	Roll Number
-Usman	24K-2014
-Asif	24I-2002
-Afzal	24I-2117
+Usman Hashmi, Asif Iqbal, Afzal Khan
 
 Group: G24
 
