@@ -1,0 +1,20 @@
+{
+  "numeric_cols": [
+    "bytes_size",
+    "total_bytes",
+    "q_ratio",
+    "zero_ratio",
+    "ff_ratio",
+    "byte_entropy",
+    "hist_bin0",
+    "hist_bin1",
+    "hist_bin2",
+    "hist_bin3",
+    "asm_size",
+    "asm_lines",
+    "opcode_count",
+    "unique_opcodes",
+    "section_count",
+    "branch_ratio"
+  ]
+}
