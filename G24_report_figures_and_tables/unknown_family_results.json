@@ -1,0 +1,9 @@
+{
+    "withheld_family": "Ramnit (Class 1)",
+    "threshold": 0.96,
+    "validation_macro_f1": 0.9690640743272323,
+    "test_accuracy": 0.9319727891156463,
+    "test_macro_f1": 0.9287590620923954,
+    "ramnit_detected_as_unknown": 0.6666666666666666,
+    "known_families_falsely_marked_unknown": 0.023255813953488372
+}

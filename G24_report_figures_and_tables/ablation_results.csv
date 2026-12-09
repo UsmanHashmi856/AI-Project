@@ -1,1 +1,5 @@
-
+Input,Classical model,Neural network
+Image only,0.6435,0.7326
+Text only,0.9814,0.9936
+Numeric only,0.9067,0.9395
+All three,0.8709,0.9186

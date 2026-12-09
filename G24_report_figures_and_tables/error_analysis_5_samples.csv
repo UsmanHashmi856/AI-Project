@@ -1,0 +1,6 @@
+Sample_Num,Model,Id,True_Class,True_Family,Pred_Class,Pred_Family,Img_Mean,Img_Std,Bytes_Size,Byte_Entropy,Q_Ratio,Opcode_Count,Section_Count,Top_Opcodes
+1,M3 Fusion,B5KcvwyrkjX8oZWbMRap,1,Ramnit,8,Obfuscator.ACY,89.74,38.34,935424,6.279,0.035,19609,6,"{'push': 4864, 'mov': 3515, 'call': 1863, 'cmp': 1377, 'lea': 1305}"
+2,M3 Fusion,hZiVAw5nREjHU1qodatK,5,Simda,8,Obfuscator.ACY,89.11,55.88,1262080,6.431,0.063,795,9,"{'mov': 172, 'push': 85, 'retn': 65, 'pop': 63, 'call': 61}"
+3,M3 Fusion,C9YJUvOwLcdK3TWa0mb8,8,Obfuscator.ACY,9,Gatak,72.65,21.2,712704,5.743,0.009,8803,6,"{'push': 2095, 'mov': 1999, 'jmp': 675, 'call': 669, 'sub': 668}"
+4,M1 Classical,CxlQ4HY35uPNJ6iLyaXk,1,Ramnit,7,Kelihos_ver1,51.86,50.84,3088384,4.055,0.012,90036,6,"{'mov': 22048, 'push': 20170, 'call': 8796, 'lea': 4789, 'pop': 4434}"
+5,M2 Image,K6xhRm7Tw0zlSNiFnPCd,1,Ramnit,6,Tracur,95.68,42.08,742400,6.631,0.002,18235,7,"{'mov': 4921, 'push': 3530, 'call': 1737, 'pop': 1108, 'lea': 978}"
