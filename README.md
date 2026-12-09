@@ -1,4 +1,4 @@
-Multimodal Malware Family Classification
+## Multimodal Malware Family Classification
 
 AI-2002 – Artificial Intelligence | Fall 2026
 
